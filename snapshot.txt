@@ -1,51 +1,4 @@
 === Gigs (gid 415332589) ===
-12.12.26 | Krautfuzz / Pyrolator / Aiden Baker | B.L.O. Kantine
-12.12.26 | Paulk | Badehaus
-12.12.26 | postponed | Goldroger - new date 22.03.27 | Columbia Theater
-12.12.26 | sold out | Sidos Weihnachtsshow 2026 - 10 | Columbiahalle
-12.12.26 | Montreal | Festsaal Kreuzberg
-12.12.26 | A night with GULVØSS II | Frannz Club
-12.12.26 | Haller | Hole44
-12.12.26 | Laing - Die Grosse Gala - Zusatzshow | Huxleys
-12.12.26 | EBBB | Lark
-12.12.26 | Rauhbein | Lido
-12.12.26 | MTTM | Monarch
-12.12.26 | sold out | Die Wilde Jagd with special guest: Love Songs | Neue Zukunft
-12.12.26 | Theresa Riemann & Schrödinger Or Boom Boom God / B. Whitehill & JD Zazie | Neue Zukunft
-12.12.26 | Berliner Philharmoniker / Marek Janowski | Philharmonie
-12.12.26 | Leonkoro Quartet | Pierre Boulez Saal
-12.12.26 | Ernia | Prachtwerk
-12.12.26 | Jerome Froese | Privatclub
-12.12.26 | Always Amy - A Tribute to Amy Winehouse | Quasimodo
-12.12.26 | Doc Horn & The Hornbabes | Roadrunners Paradise Club
-12.12.26 | Miss Bashful | Säälchen
-12.12.26 | sold out | Duesenjaeger / Tremors | Schokoladen
-12.12.26 | 30 years domizil records | Silent Green
-12.12.26 | Bad Sector / Inade / Phelios | Slaughterhouse
-12.12.26 | The Butlers - 40 years of Ska + Soulpower / The Hotknives | SO36
-12.12.26 | Quest For Rescue / Waran | Trixxter
-12.12.26 | postponed | Elif - new date: 25.09.27 | Uber Eats Music Hall
-12.12.26 | Twin Noir / Hinfort | Urban Spree
-12.12.26 | postponed | Nimo - new date tba | Velodrom
-12.12.26 | Gerhard Schöne | Waschhaus Potsdam
-12.12.26 | Rock élégant / Jejeje | West Germany
-12.12.26 | 667 Xmas Punkrock Party | Wiener Blut
-12.12.26 | V8 Wankers / Rampires | Wild At Heart
-13.12.26 | Dirk Michaelis | Admiralspalast
-13.12.26 | sold out | Opus Kink | Badehaus
-13.12.26 | sold out | Sidos Weihnachtsshow 2026 - 11 | Columbiahalle
-13.12.26 | Sebastian Hämer | Frannz Club
-13.12.26 | Sly5thAve | Gretchen
-13.12.26 | Newbeat | Hole44
-13.12.26 | Dayseeker / Northlane / Siamese | Huxleys
-13.12.26 | Weihnachtssingen im Kiez | Kesselhaus
-13.12.26 | DŸSE | Kulturhaus Insel
-13.12.26 | Megaloh / Umse / Lakmann | Lido
-13.12.26 | Alexander Lonquich | Pierre Boulez Saal
-13.12.26 | Lumaraa | Privatclub
-13.12.26 | sold out | YOK | Schokoladen
-13.12.26 | ICEOLATION | SO36
-13.12.26 | Jazz Lambaux, Felicity J Lord & 2002 with Local Gr0up | Studio dB
 14.12.26 | Mental Cruelty / Ov Sulfur / Extermination / Dismemberment / Acranius | Hole44
 14.12.26 | Fejká | Lido
 14.12.26 | Weird Bloom / Lovnis / Chico De Nazca | Neue Zukunft
@@ -127,7 +80,7 @@
 19.12.26 | sold out | Patrick Wolf | Prachtwerk
 19.12.26 | The Special Guests feat. Willie Ocean | Schokoladen
 19.12.26 | Wilhelmine | Tipi am Kanzleramt
-19.12.26 | Bonez MC & Raf Camora | Uber Arena
+19.12.26 | sold out | Bonez MC & Raf Camora | Uber Arena
 19.12.26 | Shadmehr Aghili | Uber Eats Music Hall
 19.12.26 | hubris. | Urban Spree
 19.12.26 | Organic Fat / Tomas Tulpe | Wild At Heart
@@ -302,6 +255,7 @@
 21.1.27 | Aka Rinde | Schokoladen
 22.1.27 | Skazka Orchestra | Badehaus
 22.1.27 | Clan Of Xymox | Frannz Club
+22.1.27 | new | Balkan Beats: Berlin meets Paris | Gretchen
 22.1.27 | Yael Naim | Gretchen
 22.1.27 | Ingested / Psycroptic / Netherwalker / Tracheotomy | Hole44
 22.1.27 | Marita | Kulturhaus Insel
@@ -408,7 +362,7 @@
 2.2.27 | Adéla | Huxleys
 2.2.27 | Nachtkinder | Kulturhaus Insel
 2.2.27 | cancelled | MorMor | Lark
-2.2.27 | Giles Corey | Lido
+02.02.27 | Giles Corey | Lido
 02.02.27 | Beaks | Neue Zukunft
 02.02.27 | Trio Gaspard | Pierre Boulez Saal
 03.02.27 | Sylvan Esso | Astra
@@ -419,6 +373,7 @@
 04.02.27 | Delain | Columbia Theater
 04.02.27 | Enslaved / Solstafir / Gaahls Wyrd | Festsaal Kreuzberg
 04.02.27 | Show Me The Body | Frannz Club
+04.02.27 | new | G Sessions feat. Ray Lozano & Johnny Woodham & Lisa Buchholzt & Nico Zeidler | Gretchen
 04.02.27 | Grave Digger | Hole44
 04.02.27 | Jesse Welles | Huxleys
 04.02.27 | Dummy / 13 Year Cicada | Kantine am Berghain
@@ -531,6 +486,7 @@
 12.02.27 | RasgaRasga | Badehaus
 12.02.27 | Enemy Inside | Frannz Club
 12.02.27 | IBIBO Sound Machine | Gretchen
+12.02.27 | new | Recycle: Simula presents Dance Macabre | Gretchen
 12.02.27 | East Forest | Heimathafen Neukölln
 12.02.27 | Lauren Sanderson | Hole44
 12.02.27 | In Color | Kantine am Berghain
@@ -552,9 +508,9 @@
 13.02.27 | Dizzy Disco – Aquatastisch | Heimathafen Neukölln
 13.02.27 | Karneval der Tiere | Kammermusiksaal Philharmonie
 13.02.27 | Ugly | Kantine am Berghain
-13.02.27 | The Legendary Pink Dots | Mikropol
-13.02.27 | sold out | Lambchop | Passionskirche
-13.02.27 | Schubert-Woche: Young Singers III | Pierre Boulez Saal
+13.2.27 | The Legendary Pink Dots | Mikropol
+13.2.27 | sold out | Lambchop | Passionskirche
+13.2.27 | Schubert-Woche: Young Singers III | Pierre Boulez Saal
 13.2.27 | WHAT / The Resets / Sprung Ins Leere | Wild At Heart
 13.2.27 | Viatores Quartett | Zitadelle Spandau
 14.2.27 | Max Raabe & Palast Orchester | Admiralspalast
@@ -731,6 +687,7 @@
 27.2.27 | Storm Seeker | Cassiopeia
 27.2.27 | Union 1850 / Lupus / Lucky L | Cassiopeia
 27.2.27 | Schandmaul | Columbia Theater
+27.2.27 | new | Magnus Ferrell | Frannz Club
 27.2.27 | Tutti Bounce | Gretchen
 27.2.27 | Trentemøller | Huxleys
 27.2.27 | Three For Silver | Kulturhaus Insel
@@ -909,10 +866,10 @@
 13.3.27 | Emei | Columbia Theater
 13.3.27 | Shygirl | Columbiahalle
 13.3.27 | Dschinghis Khan | Ernst-Reuter-Saal
-13.3.27 | DJ__Dave | Fitzroy
-13.3.27 | Marika Hackman | Heimathafen Neukölln
-13.3.27 | Morgan Wallen Tribute UK | Hole44
-13.3.27 | Oskar Med K | Huxleys
+13.03.27 | DJ__Dave | Fitzroy
+13.03.27 | Marika Hackman | Heimathafen Neukölln
+13.03.27 | Morgan Wallen Tribute UK | Hole44
+13.03.27 | Oskar Med K | Huxleys
 13.03.27 | Die kleine Meerjungfrau | Kammermusiksaal Philharmonie
 13.03.27 | Moritz Simon Geist / GANNA / Sonifikator / Neles0n | Kantine am Berghain
 13.03.27 | Paul Sies | Lido
@@ -1023,10 +980,10 @@
 23.03.27 | Ritter Lean | Columbia Theater
 23.03.27 | Pokey Lafarge | Lido
 23.03.27 | Sophie Hunger & Ensemble | Philharmonie
-23.03.27 | Naseer Shamma | Pierre Boulez Saal
-23.03.27 | postponed | Culcha Candela - new date 18.04.27 | Tempodrom
-24.03.27 | BLVTH | Bi Nuu
-24.03.27 | Carl Carlton & Melanie Wiegmann and the Great Band | Frannz Club
+23.3.27 | Naseer Shamma | Pierre Boulez Saal
+23.3.27 | postponed | Culcha Candela - new date 18.04.27 | Tempodrom
+24.3.27 | BLVTH | Bi Nuu
+24.3.27 | Carl Carlton & Melanie Wiegmann and the Great Band | Frannz Club
 24.3.27 | John Carrol Kirby | Gretchen
 24.3.27 | May Erlewine | Mikropol
 24.3.27 | Tony Njoku | Silent Green
@@ -1080,6 +1037,7 @@
 2.4.27 | Paris Jackson | Gretchen
 2.4.27 | Deadline / tba | Hole44
 2.4.27 | Acid Arab | Huxleys
+2.4.27 | new | *maliiik | Kantine am Berghain
 2.4.27 | Vinter | Kulturhaus Insel
 2.4.27 | Fright Years | Lark
 2.4.27 | Dead Pioneers | Lido
@@ -1146,6 +1104,7 @@
 9.4.27 | Flash Forward | Badehaus
 9.4.27 | Kati K | Columbia Theater
 9.4.27 | Die Art | Frannz Club
+9.4.27 | new | Kazdoury | Gretchen
 9.4.27 | Nouvelle Vague - A Date With Depeche Mode | Huxleys
 9.4.27 | Haqat & Cazal | Lark
 9.4.27 | End Of Green | Lido
@@ -1153,12 +1112,12 @@
 9.4.27 | sold out | Die Ärzte | Max-Schmeling-Halle
 9.4.27 | William The Conqueror | Mikropol
 9.4.27 | Helen | Neue Zukunft
-9.4.27 | Alina Ibragimova & Cédric Tiberghien | Pierre Boulez Saal
-9.4.27 | Ein Rosenkavalier | Privatclub
-9.4.27 | Damien Rice | Tempodrom
-9.4.27 | OHL / Vorsicht Stufe | Wild At Heart
-10.4.27 | sold out | Mono Inc. | Admiralspalast
-10.4.27 | Dubioza Kolektiv | Astra
+09.04.27 | Alina Ibragimova & Cédric Tiberghien | Pierre Boulez Saal
+09.04.27 | Ein Rosenkavalier | Privatclub
+09.04.27 | Damien Rice | Tempodrom
+09.04.27 | OHL / Vorsicht Stufe | Wild At Heart
+10.04.27 | sold out | Mono Inc. | Admiralspalast
+10.04.27 | Dubioza Kolektiv | Astra
 10.04.27 | Prya Ragu | Baketown
 10.04.27 | Betty Ford Boys | Bi Nuu
 10.04.27 | Josh. | Columbia Theater
@@ -1330,6 +1289,7 @@
 25.04.27 | Sukini | Lindenpark Potsdam
 25.04.27 | Moslem Rahal & Ensemble | Pierre Boulez Saal
 25.04.27 | Boundaries | SO36
+26.04.27 | new | HolyBrune | Gretchen
 26.04.27 | Diles Que No Me Maten | Silent Green
 26.04.27 | Bad Nerves | SO36
 26.04.27 | Philipp Poisel | Tempodrom
@@ -1396,6 +1356,7 @@
 06.05.27 | My'tallica Tribute | Kesselhaus
 06.05.27 | Doctor Krapula | SO36
 06.05.27 | Roland Kaiser | Uber Arena
+06.05.27 | new | Vulvarine | Urban Spree
 07.05.27 | Out Of Line Weekender - Day 2 | Astra
 07.05.27 | RapK | Columbiahalle
 07.05.27 | Vendetta Fest 2027 w/ tba- Day 1 | Neue Zukunft
@@ -1405,6 +1366,7 @@
 08.05.27 | Out Of Line Weekender - Day 3 | Astra
 08.05.27 | League Of Distortion | Badehaus
 08.05.27 | Alex Mofa Gang | Bi Nuu
+08.05.27 | new | No Cure & Psycho-Frame / Gates To Hell / Boltcutter | Hole44
 08.05.27 | Tom Hengst | Huxleys
 08.05.27 | James Marriott | Kesselhaus
 08.05.27 | The Nerves / tba | Lido
@@ -1536,23 +1498,24 @@
 29.05.27 | Crippled Balc Phoenix / Playgrounded | Lido
 29.05.27 | Desercreation Fest 2027 - Day 3 | Orwohaus
 29.05.27 | Heath Quartet | Pierre Boulez Saal
-29.05.27 | Mike + The Mechanics | Tempodrom
-29.05.27 | Clockclock | Uber Eats Music Hall
-30.05.27 | K-Pop Showdown - The Ultimate Tribute Show | Astra
+29.5.27 | Mike + The Mechanics | Tempodrom
+29.5.27 | Clockclock | Uber Eats Music Hall
+30.5.27 | K-Pop Showdown - The Ultimate Tribute Show | Astra
 30.05.27 | Omar76 | Hole44
-30.05.27 | Sholto | Lark
+30.5.27 | Sholto | Lark
 30.05.27 | Noi!se - This Means War / tba | Wild At Heart
 31.05.27 | Racing Mount Pleasant | Lido
-31.05.27 | The Elvis Story | Tempodrom
+31.5.27 | The Elvis Story | Tempodrom
 01.06.27 | Mansur Brown | Gretchen
-1.6.27 | Allah-Las | Metropol
-1.6.27 | John Vincent III | Privatclub
-1.6.27 | Rod Stewart | Uber Arena
+01.06.27 | Allah-Las | Metropol
+01.06.27 | John Vincent III | Privatclub
+01.06.27 | Rod Stewart | Uber Arena
 02.06.27 | SANGUIJUELAS DEL GUADIANA | SO36
-2.6.27 | Jorja Smith | Zitadelle Spandau
+02.06.27 | Jorja Smith | Zitadelle Spandau
 03.06.27 | Piano Man – A Tribute Concert to Billy Joel | Admiralspalast
 03.06.27 | Night in Athens | Frannz Club
-5.6.27 | KAUTA | Lido
+03.06.27 | new | Iggy Pop | Zitadelle Spandau
+05.06.27 | KAUTA | Lido
 05.06.27 | sold out | Die Ärzte | Parkbühne Wuhlheide
 05.06.27 | Wolf Parade | Peter Edel
 05.06.27 | Akademiekonzert - Orchester der Barenboim-Said Akademie & Nabil Shehata | Pierre Boulez Saal
@@ -1562,7 +1525,7 @@
 06.06.27 | sold out | Die Ärzte | Parkbühne Wuhlheide
 06.06.27 | Ida Sand & Band | Passionskirche
 07.06.27 | Daine | Gretchen
-07.06.27 | Akademiekonzert - Kammermusik mit Studierenden der Barenboim-Said Akademie | Pierre Boulez Saal
+7.6.27 | Akademiekonzert - Kammermusik mit Studierenden der Barenboim-Said Akademie | Pierre Boulez Saal
 08.06.27 | Luka Bloom | Columbia Theater
 08.06.27 | Olli Schulz & Band - Insel der Jugend Open Air | Insel der Jugend Open Air
 08.06.27 | Kristian Bezuidenhout | Pierre Boulez Saal
@@ -1572,7 +1535,7 @@
 10.06.27 | Beach Bunny | Hole44
 11.06.27 | Static-X | Columbia Theater
 11.06.27 | Dweezil Zappa | Metropol
-11.6.27 | Ebru Gündeş | Uber Arena
+11.06.27 | Ebru Gündeş | Uber Arena
 11.06.27 | Mondo Generator / tba | Wild At Heart
 12.06.27 | Carla Ahad | Beach Neukölln
 12.06.27 | Ikkimel & Friends | Parkbühne Wuhlheide
@@ -1623,21 +1586,21 @@
 01.07.27 | Angus & Julia Stone | Tempodrom
 02.07.27 | Harry Styles / Getdown Services | Flughafen Tempelhof
 02.07.27 | MARILLION | Tempodrom
-02.07.27 | Sportfreunde Stiller - open air | Waschhaus Potsdam
+2.7.27 | Sportfreunde Stiller - open air | Waschhaus Potsdam
 03.07.27 | Berlin Breakout! 2027 | Astra
 03.07.27 | Harry Styles / Getdown Services | Flughafen Tempelhof
 04.07.27 | The Hooters | Columbia Theater
-05.07.27 | Christopher Cross | Admiralspalast
+5.7.27 | Christopher Cross | Admiralspalast
 06.07.27 | Patti Smith Quartet | Zitadelle Spandau
 12.07.27 | Crowded House | Admiralspalast
 14.07.27 | Amy MacDonald | Zitadelle Spandau
 15.07.27 | ZZ-Top | Zitadelle Spandau
 16.07.27 | The Spits | Lido
-16.7.27 | Wolfcity Fest - Day 1 | Neue Zukunft
+16.07.27 | Wolfcity Fest - Day 1 | Neue Zukunft
 16.07.27 | Beth Gibbons | Tempodrom
 16.07.27 | Santiano | Waldbühne
 16.07.27 | Das Lumpenpack - open air | Waschhaus Potsdam
-17.7.27 | Wolfcity Fest - Day 2 | Neue Zukunft
+17.07.27 | Wolfcity Fest - Day 2 | Neue Zukunft
 29.07.27 | Mike Love | Lark
 29.07.27 | JOHN BUSH | Lido
 31.07.27 | Sarah Connor | Waldbühne
@@ -1645,24 +1608,24 @@
 05.08.27 | Dieter Thomas Kuhn & Band | Waldbühne
 06.08.27 | Dieter Thomas Kuhn & Band | Waldbühne
 06.08.27 | The Chemical Brothers | Zitadelle Spandau
-07.08.27 | Bonez MC / Raf Camora | Parkbühne Wuhlheide
-07.08.27 | Dieter Thomas Kuhn & Band | Waldbühne
-12.08.27 | David Kushner | Huxleys
-12.08.27 | ORWOhaus Festival XX – Das Jubiläum | ORWOhaus
-13.08.27 | The Wailers | Huxleys
-13.08.27 | Alexander Marcus | Zitadelle Spandau
-14.08.27 | Bricks Agency Open Air - Bangerfabrique, Tara Emily, Miss Marla, Secret Act | Kulturbrauerei
-14.08.27 | Broilers | Waldbühne
-17.08.27 | Manolito Simonet y su Trabuco | Kesselhaus
-18.08.27 | Fontaines D.C. | Parkbühne Wuhlheide
-20.8.27 | Die Fantastischen Vier | Waldbühne
-20.8.27 | Klassentreffen Festival - Marteria, Samy Deluxe, Freundeskreis FK30, Gentleman, Torch, M.O.R., Eko Fresh u.v.a. - Day 1 | Zentraler Festplatz
-21.8.27 | Alexander Eder - Open Air | Kulturbrauerei
+7.8.27 | Bonez MC / Raf Camora | Parkbühne Wuhlheide
+7.8.27 | Dieter Thomas Kuhn & Band | Waldbühne
+12.8.27 | David Kushner | Huxleys
+12.8.27 | ORWOhaus Festival XX – Das Jubiläum | ORWOhaus
+13.8.27 | The Wailers | Huxleys
+13.8.27 | Alexander Marcus | Zitadelle Spandau
+14.8.27 | Bricks Agency Open Air - Bangerfabrique, Tara Emily, Miss Marla, Secret Act | Kulturbrauerei
+14.8.27 | Broilers | Waldbühne
+17.8.27 | Manolito Simonet y su Trabuco | Kesselhaus
+18.8.27 | Fontaines D.C. | Parkbühne Wuhlheide
+20.08.27 | Die Fantastischen Vier | Waldbühne
+20.08.27 | Klassentreffen Festival - Marteria, Samy Deluxe, Freundeskreis FK30, Gentleman, Torch, M.O.R., Eko Fresh u.v.a. - Day 1 | Zentraler Festplatz
+21.08.27 | Alexander Eder - Open Air | Kulturbrauerei
 21.8.27 | Roland Kaiser | Waldbühne
 21.8.27 | Klassentreffen Festival - Marteria, Samy Deluxe, Freundeskreis FK30, Gentleman, Torch, M.O.R., Eko Fresh u.v.a. - Day 2 | Zentraler Festplatz
-21.8.27 | Nico Santos | Zitadelle Spandau
-22.8.27 | Roland Kaiser | Waldbühne
-24.8.27 | Pop-Kultur Festival 2027 - Day 1 | Several Locations
+21.08.27 | Nico Santos | Zitadelle Spandau
+22.08.27 | Roland Kaiser | Waldbühne
+24.08.27 | Pop-Kultur Festival 2027 - Day 1 | Several Locations
 25.8.27 | Pop-Kultur Festival 2027 - Day 2 | Several Locations
 25.8.27 | Tokio Hotel | Waldbühne
 26.08.27 | Unheilig | Parkbühne Wuhlheide
@@ -1675,91 +1638,93 @@
 29.08.27 | Pop-Kultur Festival 2027 - Day 6 | Several Locations
 1.9.27 | sold out | Nick Cave with Colin Greenwood | Admiralspalast
 2.9.27 | sold out | Nick Cave with Colin Greenwood | Admiralspalast
-02.09.27 | Absent | Columbia Theater
-03.09.27 | sold out | Nick Cave with Colin Greenwood | Admiralspalast
-04.09.27 | Christian Steiffen | Gärten Der Welt
+2.9.27 | Absent | Columbia Theater
+3.9.27 | sold out | Nick Cave with Colin Greenwood | Admiralspalast
+4.9.27 | Christian Steiffen | Gärten Der Welt
 4.9.27 | Takt32 & Friends | Huxleys
-4.9.27 | Angelzoom | Maschinenhaus
+04.09.27 | Angelzoom | Maschinenhaus
 04.09.27 | Clueso | Waldbühne
 04.09.27 | Knorkator | Waschhaus Potsdam
-06.09.27 | Sophia (not the band) | Huxleys
-6.9.27 | Midnight Generation | Metropol
-9.9.27 | Ziggy Alberts | Huxleys
-10.9.27 | Kolja Goldstein | Metropol
-10.9.27 | Danger Dan - Zusatztermin | Parkbühne Wuhlheide
-10.9.27 | Maffay & Oerding - Zusaztermin | Waldbühne
-11.9.27 | Dio Alive | Lindenpark Potsdam
+6.9.27 | Sophia (not the band) | Huxleys
+06.09.27 | Midnight Generation | Metropol
+09.09.27 | Ziggy Alberts | Huxleys
+10.09.27 | Kolja Goldstein | Metropol
+10.09.27 | Danger Dan - Zusatztermin | Parkbühne Wuhlheide
+10.09.27 | Maffay & Oerding - Zusaztermin | Waldbühne
+11.09.27 | Dio Alive | Lindenpark Potsdam
 11.09.27 | sold out | Danger Dan | Parkbühne Wuhlheide
-11.09.27 | RED FOREST | Tempodrom
+11.9.27 | RED FOREST | Tempodrom
 11.09.27 | Archive | Uber Eats Music Hall
 11.9.27 | Maffay & Oerding | Waldbühne
-12.09.27 | Grossstadtgeflüster | Columbiahalle
-12.09.27 | Joris | Festsaal Kreuzberg
-12.09.27 | IC Falkenberg | Maschinenhaus
-13.09.27 | Jacob Fortyhands | Mikropol
-13.09.27 | Ronan Keating | Uber Arena
-15.09.27 | Fil - Lieder of the world | Waschhaus Potsdam
-17.09.27 | The Chats / tba | Astra
+12.9.27 | Grossstadtgeflüster | Columbiahalle
+12.9.27 | Joris | Festsaal Kreuzberg
+12.9.27 | IC Falkenberg | Maschinenhaus
+13.9.27 | Jacob Fortyhands | Mikropol
+13.9.27 | Ronan Keating | Uber Arena
+15.9.27 | Fil - Lieder of the world | Waschhaus Potsdam
+17.9.27 | The Chats / tba | Astra
 17.9.27 | Scott Matthew | Bar Jeder Vernunft
-18.09.27 | Scott Matthew | Bar Jeder Vernunft
-18.9.27 | Lina | Columbia Theater
-18.9.27 | Diorama | Hole44
-18.9.27 | X-Perience | Maschinenhaus
-18.9.27 | Element Of Crime / Lina Maly & Buntspecht | Parkbühne Wuhlheide
-18.9.27 | Nadja Benaissa | Privatclub
-19.9.27 | Scott Matthew | Bar Jeder Vernunft
-23.9.27 | Sivert Hoyem | Huxleys
-23.9.27 | Kollegah & Farid Bang | Uber Eats Music Hall
-24.9.27 | 2raumwohnung | Columbiahalle
+18.9.27 | Scott Matthew | Bar Jeder Vernunft
+18.09.27 | Lina | Columbia Theater
+18.09.27 | Diorama | Hole44
+18.09.27 | X-Perience | Maschinenhaus
+18.09.27 | Element Of Crime / Lina Maly & Buntspecht | Parkbühne Wuhlheide
+18.09.27 | Nadja Benaissa | Privatclub
+19.09.27 | Scott Matthew | Bar Jeder Vernunft
+23.09.27 | Sivert Hoyem | Huxleys
+23.09.27 | Kollegah & Farid Bang | Uber Eats Music Hall
+24.09.27 | 2raumwohnung | Columbiahalle
 24.9.27 | Ckay | Hole44
-24.09.27 | Die Ostrocklegenden | Lindenpark Potsdam
-24.09.27 | Sido – Ich liebe es Tour 2027 - 1 | Max-Schmeling-Halle
+24.9.27 | Die Ostrocklegenden | Lindenpark Potsdam
+24.9.27 | Sido – Ich liebe es Tour 2027 - 1 | Max-Schmeling-Halle
 25.09.27 | Christin Stark | Columbia Theater
 25.09.27 | Dekker | Lido
+25.09.27 | new | Anne West | Prachtwerk
 25.09.27 | The Teskey Brothers / Ocean Alley | Tempodrom
-25.09.27 | Montez | Uber Arena
-25.09.27 | Elif | Uber Eats Music Hall
-26.09.27 | Kwam.E | Huxleys
-27.09.27 | Siovo | Heimathafen Neukölln
+25.9.27 | Montez | Uber Arena
+25.9.27 | Elif | Uber Eats Music Hall
+26.9.27 | Kwam.E | Huxleys
+27.9.27 | Siovo | Heimathafen Neukölln
 29.9.27 | Britallica / Spinors | Privatclub
-30.9.27 | Mass Of The Fermenting Dregs | Hole44
-30.9.27 | New Waves Day Club Edition - Mouth Ulcers / Then Comes Silence / The Depths | Lido
+30.09.27 | Mass Of The Fermenting Dregs | Hole44
+30.09.27 | New Waves Day Club Edition - Mouth Ulcers / Then Comes Silence / The Depths | Lido
 01.10.27 | EPICA | Admiralspalast
 01.10.27 | Moderat | Arena Berlin
 01.10.27 | Projekt Pitchfork | Astra
 01.10.27 | Vega | Kesselhaus
-2.10.27 | Moderat | Arena Berlin
+02.10.27 | Moderat | Arena Berlin
 2.10.27 | Lychee Lassi | Gretchen
 2.10.27 | 6euroneunzig | Huxleys
 2.10.27 | Jean-Michel Jarre | Uber Arena
 3.10.27 | Moderat | Arena Berlin
-03.10.27 | Scala & Kolacny Brothers | Tempodrom
+3.10.27 | Scala & Kolacny Brothers | Tempodrom
 04.10.27 | Bernhard Brink | Admiralspalast
 04.10.27 | Any Given Day | Festsaal Kreuzberg
 05.10.27 | Fruchtiger Beigeschmack | Privatclub
 06.10.27 | Jain | Huxleys
-06.10.27 | NIGHTS ON BROADWAY: Anniversary Tour '27 | Tempodrom
-07.10.27 | Höhner – Küss de met Tour 2027 | Admiralspalast
+6.10.27 | NIGHTS ON BROADWAY: Anniversary Tour '27 | Tempodrom
+7.10.27 | Höhner – Küss de met Tour 2027 | Admiralspalast
 7.10.27 | The Mission | Columbia Theater
 7.10.27 | Leo Kaminski | Lark
 7.10.27 | NIGHTS ON BROADWAY: Anniversary Tour '27 | Tempodrom
-8.10.27 | Moderat | Arena Berlin
-8.10.27 | D/TROIT | Frannz Club
+08.10.27 | Moderat | Arena Berlin
+08.10.27 | D/TROIT | Frannz Club
 08.10.27 | Tom Twers | Huxleys
 08.10.27 | Hank | Kantine am Berghain
 08.10.27 | Keimzeit | Lindenpark Potsdam
 08.10.27 | Sido – Ich liebe es Tour 2027 - 2 | Max-Schmeling-Halle
 9.10.27 | Moderat | Arena Berlin
-9.10.27 | Skipinnish | Columbia Theater
-9.10.27 | Keimzeit | Lindenpark Potsdam
-9.10.27 | Meshuggah / Periphery / Vildjharta | Uber Eats Music Hall
-9.10.27 | Roy Bianco & Die Abbrunzati Boys | Velodrom
+09.10.27 | Skipinnish | Columbia Theater
+09.10.27 | Keimzeit | Lindenpark Potsdam
+09.10.27 | Meshuggah / Periphery / Vildjharta | Uber Eats Music Hall
+09.10.27 | Roy Bianco & Die Abbrunzati Boys | Velodrom
 10.10.27 | SWR Big Band / Max Mutzke | Admiralspalast
 10.10.27 | Moderat | Arena Berlin
 12.10.27 | Foreigner / Europe | Max-Schmeling-Halle
 13.10.27 | The Kilkennys | Columbia Theater
 14.10.27 | JETHRO TULL | Tempodrom
 15.10.27 | Avec / Nono | Frannz Club
+15.10.27 | new | Lenge | Kantine am Berghain
 15.10.27 | Mireille Mathieu | Tempodrom
 16.10.27 | Drogu | Badehaus
 16.10.27 | Teer | Kantine am Berghain
@@ -1767,6 +1732,7 @@
 16.10.27 | Louis Philippson | Tempodrom
 16.10.27 | Andreas Gabalier | Uber Arena
 17.10.27 | Frank Turner & The Sleeping Souls / Skinny Lister / Beans On Toast | Columbiahalle
+17.10.27 | new | Cannibale Corpse / Kataklysme / Deicide | Huxleys
 17.10.27 | Kovacs | Metropol
 19.10.27 | Brit Floyd | Admiralspalast
 19.10.27 | Dame | Huxleys
@@ -1791,16 +1757,17 @@
 28.10.27 | Die Prinzen | Uber Arena
 29.10.27 | Rodeo 5000 | Badehaus
 29.10.27 | Matterz | Columbia Theater
+29.10.27 | new | Iseo & Dodosound | Gretchen
 29.10.27 | POWERWOLF | Uber Arena
 30.10.27 | Andrea Berg | Uber Arena
 02.11.27 | Kontra K | Uber Arena
 03.11.27 | Kontra K | Uber Arena
-5.11.27 | Moka Efti Orchestra / Benno Fürmann | Admiralspalast
-5.11.27 | BSMG | Bi Nuu
-5.11.27 | Kieran Goss / Annie Kinsella | Lindenpark Potsdam
-5.11.27 | The Beauty Of Gemina | Mikropol
-6.11.27 | Deine Freunde - 1 | Tempodrom
-6.11.27 | William Shakespeare’s Romeo + Juliet Film in Concert | Uber Eats Music Hall
+05.11.27 | Moka Efti Orchestra / Benno Fürmann | Admiralspalast
+05.11.27 | BSMG | Bi Nuu
+05.11.27 | Kieran Goss / Annie Kinsella | Lindenpark Potsdam
+05.11.27 | The Beauty Of Gemina | Mikropol
+06.11.27 | Deine Freunde - 1 | Tempodrom
+06.11.27 | William Shakespeare’s Romeo + Juliet Film in Concert | Uber Eats Music Hall
 07.11.27 | Deine Freunde - 2 | Tempodrom
 09.11.27 | Barclay James Harvest feat. Les Holroyd | Admiralspalast
 11.11.27 | Conic Rose | Gretchen
@@ -1808,6 +1775,7 @@
 11.11.27 | Grossstadtwahnsinn Festival 2027 - Day 1 | SO36
 12.11.27 | Vicky | Huxleys
 12.11.27 | Grossstadtwahnsinn Festival 2027 - Day 2 | SO36
+12.11.27 | new | Dikka | Uber Arena
 13.11.27 | Roller Derby | Frannz Club
 13.11.27 | SCHILLER | Huxleys
 13.11.27 | Alenna Rose | Kulturhaus Insel
@@ -1829,6 +1797,7 @@
 20.11.27 | Bruce Dickinson | Uber Eats Music Hall
 20.11.27 | Heilung / Lilith Max | Velodrom
 21.11.27 | Lichterkinder | Uber Eats Music Hall
+24.11.27 | new | Wylhem | Frannz Club
 24.11.27 | Hang Massive | Huxleys
 25.11.27 | Die Orsons | Huxleys
 25.11.27 | Disney in Concert | Uber Arena
@@ -1840,12 +1809,12 @@
 28.11.27 | The Human League | Uber Eats Music Hall
 30.11.27 | BAC | Heimathafen Neukölln
 02.12.27 | Public Image Limited | Columbia Theater
-02.12.27 | The Sires / Vista Vision | Schokoladen
+2.12.27 | The Sires / Vista Vision | Schokoladen
 03.12.27 | Smokie | Admiralspalast
-03.12.27 | Provinz | Max-Schmeling-Halle
-04.12.27 | Faun | Heimathafen Neukölln
-04.12.27 | Teuterekordz | Huxleys
-04.12.27 | Provinz - Zusatzshow | Max-Schmeling-Halle
+3.12.27 | Provinz | Max-Schmeling-Halle
+4.12.27 | Faun | Heimathafen Neukölln
+4.12.27 | Teuterekordz | Huxleys
+4.12.27 | Provinz - Zusatzshow | Max-Schmeling-Halle
 09.12.27 | Deutschland von oben – Vivaldi: Die Vier Jahreszeiten / Philharmonie Leipzig | Admiralspalast
 09.12.27 | Paulwetz | Astra
 10.12.27 | JULI | Huxleys
@@ -1866,9 +1835,9 @@
 26.12.27 | The Story of Bruce Springsteen - The Bruce Springsteen Tribute Show | Admiralspalast
 11.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 12.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
-13.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
+13.1.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 14.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
-15.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
+15.1.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 16.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 18.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 18.01.28 | Atlas | Badehaus
@@ -1876,22 +1845,24 @@
 20.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 21.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
 22.1.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
-23.1.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
-29.1.28 | Kool Savas | Uber Arena
+23.01.28 | Richard O'Brien's Rocky Horror Show | Admiralspalast
+29.01.28 | Kool Savas | Uber Arena
 01.02.28 | Deine Lakaien | Philharmonie
 07.02.28 | Ben Folds | RBB Sendesaal
 10.02.28 | Herman van Veen | Admiralspalast
 11.02.28 | Herman van Veen | Admiralspalast
-12.2.28 | Herman van Veen | Admiralspalast
+12.02.28 | Herman van Veen | Admiralspalast
 13.02.28 | Herman van Veen | Admiralspalast
-10.3.28 | Northern Lite | Waschhaus Potsdam
+10.03.28 | Northern Lite | Waschhaus Potsdam
 11.03.28 | Kafvka | Huxleys
+17.03.28 | new | Camouflage | Columbiahalle
 25.03.28 | Kamrad | Tempodrom
 31.03.28 | Kerstin Ott | Max-Schmeling-Halle
 05.04.28 | Agatha Is Dead! | Huxleys
 19.05.28 | Julian Sommer | Huxleys
 12.06.28 | Herbert Grönemeyer | Waldbühne
 28.12.30 | TZK | Columbiahalle
+18.3.37 | new | G Sessions 360° Live Show feat. Kagami, Sedric Perry & Guests | Gretchen
 05.-06.03.27 | Double Whammy No 4 w/ The Jackets, Sux Sux Sux, The Viceroyes, The Trainwrecks | Several Locations
 06.-08.05.27 | Out Of Line Weekender | Astra
 07.-08.05.27 | Vendetta Fest 2027 | Neue Zukunft
