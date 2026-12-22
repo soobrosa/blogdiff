@@ -1,9 +1,4 @@
 === Gigs (gid 415332589) ===
-21.12.26 | sold out | Sidos Weihnachtsshow 2026 - 18 | Columbiahalle
-21.12.26 | Spangenberg plays Nirvana | Kammermusiksaal Philharmonie
-21.12.26 | Sir András Schiff | Pierre Boulez Saal
-21.12.26 | Jaguwar / Crush Tones | Schokoladen
-21.12.26 | Tristan Brusch | Theater Des Westens
 22.12.26 | sold out | Sidos Weihnachtsshow 2026 - 19 | Columbiahalle
 22.12.26 | Mola | Festsaal Kreuzberg
 22.12.26 | Ivo Der Bandit | Kesselhaus
