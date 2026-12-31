@@ -1,18 +1,4 @@
 === Gigs (gid 415332589) ===
-29.12.26 | Die Liga Der Gewöhnlichen Gentlemen | Bi Nuu
-29.12.26 | Extrabreit | Hole44
-29.12.26 | 17 Hippies | Kesselhaus
-29.12.26 | Berliner Philharmoniker / Kirill Petrenko / Alexander Malofeev / David Guerrier | Philharmonie
-29.12.26 | Sir András Schiff, Jörg Widmann & Isabelle Faust | Pierre Boulez Saal
-29.12.26 | Rummelsnuff / Maat Asbach | SO36
-30.12.26 | Alexa Feser | Columbia Theater
-30.12.26 | Tschechische Kammerphilharmonie Prag | Kammermusiksaal Philharmonie
-30.12.26 | 17 Hippies | Kesselhaus
-30.12.26 | Berliner Philharmoniker / Kirill Petrenko / Alexander Malofeev / David Guerrier | Philharmonie
-30.12.26 | Berliner Weisse / Bernauer Kneipenchor / Derry | SO36
-30.12.26 | LaFee | Uber Eats Music Hall
-30.12.26 | Eisheilige Nacht w/ Subway To Sally, Fiddler's Green, Manntra, Saint City Orchestra | Waschhaus Potsdam
-30.12.26 | She-Male Trouble / Angora Club | Wild At Heart
 31.12.26 | Berliner Philharmoniker / Kirill Petrenko / Alexander Malofeev / David Guerrier | Philharmonie
 31.12.26 | Sir András Schiff, Jörg Widmann & Clemens Hagen | Pierre Boulez Saal
 31.12.26 | Van Urst / Third Lung live | Schokoladen
@@ -32,6 +18,7 @@
 02.01.27 | Knattertones / tba | Wild At Heart
 03.01.27 | Peer Gynt für Kinder | Kammermusiksaal Philharmonie
 03.01.27 | Metropolis Orchester Berlin / Knut Elstermann | Theater im Delphi
+04.01.27 | new | Slowraw / Lucy Francesca Dron | Schokoladen
 04.01.27 | Thees Uhlmann - solo | Theater Des Westens
 05.01.27 | Peer Gynt! – Deutsch-Skandinavische Jugend-Philharmonie | Philharmonie
 06.01.27 | Holly Humberstone / Liang Lawrence | Festsaal Kreuzberg
@@ -40,7 +27,7 @@
 06.01.27 | Dark Selbo / CHEEKY | Schokoladen
 06.01.27 | Eden Cami - Wild Wednesday - Eintritt frei | Wild At Heart
 07.01.27 | Mavie / Ditt / Althoetmar / Josefa / Strauss / Bader-Iskraut | Kammermusiksaal Philharmonie
-07.01.27 | Death Party / tba | Schokoladen
+07.01.27 | Death Party / Bikinizone | Schokoladen
 07.01.27 | new | Die Verlierer - Zusatzshow / Jeff Clarke / Gina D'Orio mit Chris Imler | SO36
 07.01.27 | Unheilig + special guest | Uber Arena
 08.01.27 | sold out | Mach One | Festsaal Kreuzberg
@@ -49,6 +36,7 @@
 08.01.27 | PURPLE RISING - THE DEEP PURPLE EXPERIENCE | Lindenpark Potsdam
 08.01.27 | Berlin Bowie Fest 2027 - The 80th Birthday Bash w/ Tangerine Dream | Metropol
 08.01.27 | Jazz Night ft. Andrea Marcelli & Kurkuma | Quasimodo
+08.01.27 | new | Wood in di fire | Schokoladen
 08.01.27 | new | Die Verlierer / Tense / Dear Omen | SO36
 08.01.27 | Stahlzeit | Tempodrom
 08.01.27 | Veto / Barking Spiders | Wild At Heart
@@ -132,6 +120,7 @@
 20.01.27 | Cuarteto Casals | Pierre Boulez Saal
 20.01.27 | Simon Höfele // Johanna Zimmer // RSB // Vimbayi Kaziboni - Ultraschall Berlin 2027 | Radialsystem
 20.01.27 | DSO Berlin / Vitali Alekseenok / Tamara Stefanovich - Ultraschall Berlin 2027 | RBB Sendesaal
+20.01.27 | new | L'Ome / Dusk Saffron | Schokoladen
 20.01.27 | da Googie / Cara Tivey | Silent Green
 20.01.27 | Undead Abuelas - Wild Wednesday Eintritt frei | Wild At Heart
 21.01.27 | new | Floppy Disk / Lore Vain | Badehaus
@@ -173,6 +162,7 @@
 23.01.27 | Neue Vocalsolisten - Ultraschall Berlin 2027 | Radialsystem
 23.01.27 | Porträtkonzert Georgia Koumará - Ultraschall Berlin 2027 | Radialsystem
 23.01.27 | Twenty Fingers Duo - Ultraschall Berlin 2027 | Radialsystem
+23.01.27 | sold out | Sudden Infant / Eure Wunden | Schokoladen
 23.01.27 | Fliehende Stürme / Der Fluch / Totenwald / Elektrokohle | SO36
 23.01.27 | cancelled | Jan Böhmermann + Rundfunk-Tanzorchester Ehrenfeld | Uber Arena
 23.01.27 | Paul van Dyk | Uber Eats Music Hall
@@ -194,10 +184,10 @@
 24.01.27 | Mon Laferte | Uber Eats Music Hall
 25.01.27 | Ivy Knight | 8MM Bar
 25.01.27 | Akademiekonzert - Kammermusik mit Studierenden der Barenboim-Said Akademie | Pierre Boulez Saal
-25.01.27 | Knitting | Schokoladen
+25.01.27 | Knitting / Blick | Schokoladen
 25.01.27 | Punch Brothers | UDK
 26.01.27 | Cascada | Huxleys
-26.01.27 | Yur Mum / tba | Schokoladen
+26.01.27 | Yur Mum / Gandara | Schokoladen
 26.01.27 | new | 1Verse | SO36
 26.01.27 | aespa | Uber Arena
 27.01.27 | Friendly Fires | Frannz Club
@@ -250,7 +240,7 @@
 30.01.27 | New York Gospel Stars | Passionskirche
 30.01.27 | Piotr Anderszewski | Pierre Boulez Saal
 30.01.27 | Jared James Nichols | Prachtwerk
-30.01.27 | Whippets | Schokoladen
+30.01.27 | Whippets / Zigaretti | Schokoladen
 30.01.27 | Bijelo Dugme | Uber Eats Music Hall
 30.01.27 | Los Bandidos & Friendes / Werner Braun& The Rocket Flames | Wild At Heart
 31.01.27 | Noah Gundersen / Zander Hawley | Badehaus
@@ -426,6 +416,7 @@
 13.02.27 | Ugly | Kantine am Berghain
 13.02.27 | new | Eek A Mouse | Lido
 13.02.27 | The Legendary Pink Dots | Mikropol
+13.02.27 | new | Skyjoggers / Aptera / Abanamat - Blues Bumps Fest 2027 Warm-Up | Neue Zukunft
 13.02.27 | sold out | Lambchop | Passionskirche
 13.02.27 | Schubert-Woche: Young Singers III | Pierre Boulez Saal
 13.02.27 | WHAT / The Resets / Sprung Ins Leere | Wild At Heart
@@ -628,6 +619,7 @@
 28.02.27 | Kammerorchester Neue Philharmonie Hamburg / Mikaelyan | Kammermusiksaal Philharmonie
 28.02.27 | Error | Kantine am Berghain
 28.02.27 | Soak | Mikropol
+28.02.27 | new | Blues Bumps Fest 2027 - Rising Dao, Calgolla, Aunt, Polly, Joshburger, Ende September, A Lazy Cat, visuals by Sector 7G | Neue Zukunft
 28.02.27 | The Velveteers | Neue Zukunft
 28.02.27 | Heather Nova | Passionskirche
 28.02.27 | Belcea Quartet | Pierre Boulez Saal
@@ -1240,6 +1232,7 @@
 23.04.27 | Seelennacht / BVTRFLY / K.CNVX | Lindenpark Potsdam
 23.04.27 | Freak Schroeder | Maschinenhaus
 23.04.27 | Saint City Orchestra | Mikropol
+23.04.27 | new | Vapors Of Morphine | Neue Zukunft
 23.04.27 | Maneater / Human Abyss | ORWOhaus
 23.04.27 | Rafael Fingerlos & Joseph Middleton | Pierre Boulez Saal
 23.04.27 | DenManTau | Privatclub
